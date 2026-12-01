@@ -3,7 +3,7 @@ lombok = "1.18.48"
 mariadb = "4.0.0"
 json = "20260814"
 gson = "2.15.0"
-jedis = "8.0.2"
+jedis = "8.1.0"
 junit = "6.0.0"
 shadow = "9.6.1"
 
